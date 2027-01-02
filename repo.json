@@ -3,7 +3,7 @@
     "Author": "V",
     "Name": "VSX Toolbox",
     "InternalName": "VSXRoutines",
-    "AssemblyVersion": "1.812.0.0",
+    "AssemblyVersion": "1.814.0.0",
     "Punchline": "Your whole raid night in one window: replays, FF Logs, crafting, gearing and more.",
     "Description": "One window for everything between the ready check and the clear.\n\n★ RAID\n• Raid Analysis: replay any pull in 2D or 3D and see who fell, to what, and why\n• FF Logs: search as you type, or right click a player for their savage and ultimate parses\n• Countdown, boss info, hidden casts, slide cast timer, positionals, raid plans and Live Parse\n\n★ CRAFT AND GEAR\n• ArtiCraft: recipes, solvers, simulation, Trial Synthesis and auto crafting\n• Best in slot sets, a gear simulator, the market board and Trade Off\n\n★ EVERY DAY\n• Quick job and glamour changes, teleport menu, mouseover ground targets and camera dash\n• Gaze, horizontal party list, Ping and FPS, and Spotify controls\n• Multiboxing: see and control your other client from inside the game\n\nType in the search box to find any feature, or right click a menu to add it to your favorites.\nOpen it with /v",
     "Tags": ["quality of life", "raid", "animation lock", "party list", "fflogs", "gearing", "multibox"],
