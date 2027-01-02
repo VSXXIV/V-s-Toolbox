@@ -3,7 +3,7 @@
     "Author": "V",
     "Name": "VSX Toolbox",
     "InternalName": "VSXRoutines",
-    "AssemblyVersion": "1.808.0.0",
+    "AssemblyVersion": "1.810.0.0",
     "Punchline": "One toolbox for raiding, gearing and everyday FFXIV.",
     "Description": "VSX Toolbox brings raid and everyday tools together in one window.\n\n• Raiding: countdown, boss info, slide cast timer, positional indicators, raid plans, FF Logs and Tomestone progress\n• Gearing: best in slot sets and a gear simulator\n• Quality of life: quick job and glamour changes, mouseover ground targets, camera dash, horizontal party list and Spotify controls\n• Multiboxing: see and control your other client from inside the game\n\nSearch for any feature, or right click a menu to add it to your favorites.",
     "Tags": ["quality of life", "raid", "animation lock", "party list", "fflogs", "gearing", "multibox"],
